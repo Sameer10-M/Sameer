@@ -3,7 +3,6 @@ Name :Nusrath Fathima
 
 
 
-```
 float stack[50];
 int top;
 
@@ -14,4 +13,4 @@ void peek()
     else
         printf("%.2f", stack[top]);
 }
-```
+
